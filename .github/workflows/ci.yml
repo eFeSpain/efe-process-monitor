@@ -71,7 +71,7 @@ jobs:
       # G101 is excluded globally: it is a lexical match on identifiers such as
       # auth_* / login_* / token in the translation maps, not a credential.
       - name: gosec
-        uses: securego/gosec@v2.30.0
+        uses: securego/gosec@v2.31.0
         with:
           args: >-
             -exclude-generated
